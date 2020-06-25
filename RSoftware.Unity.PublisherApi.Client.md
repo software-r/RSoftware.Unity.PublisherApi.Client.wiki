@@ -31,7 +31,9 @@ Methods
 | `Task<SalesPeriodInfo>` | GetSalesAsync(`SalesPeriod` period) |  | 
 | `Task<SalesPeriodInfo>` | GetSalesAsync(`DateTimeOffset` period) |  | 
 | `Task<SalesPeriod[]>` | GetSalesPeriodsAsync() |  | 
+| `Task<Account[]>` | GetUserAccountsAsync() |  | 
 | `Task<UserInfo>` | GetUserInfoAsync() |  | 
+| `Task<Voucher[]>` | GetVouchersAsync() |  | 
 | `Task<LoginResult>` | LoginAsync(`String` username, `String` password, `TwoFactorAuthData` tfaResumeData = null, `String` tfaCode = null) |  | 
 | `Task<LoginResult>` | LoginAsync(`TwoFactorAuthData` tfaResumeData, `String` tfaCode) |  | 
 | `void` | LoginWithTokenAsync(`String` token) |  | 

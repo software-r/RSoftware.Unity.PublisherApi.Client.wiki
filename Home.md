@@ -9,6 +9,10 @@
 
 - [`UnityPublisherApiException`](RSoftware.Unity.PublisherApi.Client.Exceptions#unitypublisherapiexception)
 
+## [RSoftware.Unity.PublisherApi.Client.Models.Accounts](RSoftware.Unity.PublisherApi.Client.Models.Accounts)
+
+- [`Account`](RSoftware.Unity.PublisherApi.Client.Models.Accounts#account)
+
 ## [RSoftware.Unity.PublisherApi.Client.Models.Api](RSoftware.Unity.PublisherApi.Client.Models.Api)
 
 - [`Invoice`](RSoftware.Unity.PublisherApi.Client.Models.Api#invoice)
@@ -16,7 +20,6 @@
 
 ## [RSoftware.Unity.PublisherApi.Client.Models.Downloads](RSoftware.Unity.PublisherApi.Client.Models.Downloads)
 
-- [`DownloadsResponse`](RSoftware.Unity.PublisherApi.Client.Models.Downloads#downloadsresponse)
 - [`PackageDownloads`](RSoftware.Unity.PublisherApi.Client.Models.Downloads#packagedownloads)
 - [`PackageFilter`](RSoftware.Unity.PublisherApi.Client.Models.Downloads#packagefilter)
 - [`PackageLink`](RSoftware.Unity.PublisherApi.Client.Models.Downloads#packagelink)
@@ -24,7 +27,6 @@
 ## [RSoftware.Unity.PublisherApi.Client.Models.Invoices](RSoftware.Unity.PublisherApi.Client.Models.Invoices)
 
 - [`Invoice`](RSoftware.Unity.PublisherApi.Client.Models.Invoices#invoice)
-- [`InvoiceResponse`](RSoftware.Unity.PublisherApi.Client.Models.Invoices#invoiceresponse)
 - [`InvoiceStatus`](RSoftware.Unity.PublisherApi.Client.Models.Invoices#invoicestatus)
 
 ## [RSoftware.Unity.PublisherApi.Client.Models.Login](RSoftware.Unity.PublisherApi.Client.Models.Login)
@@ -73,4 +75,8 @@
 - [`UserInfo`](RSoftware.Unity.PublisherApi.Client.Models.User#userinfo)
 - [`UserInfoKeyImage`](RSoftware.Unity.PublisherApi.Client.Models.User#userinfokeyimage)
 - [`UserInfoPublisher`](RSoftware.Unity.PublisherApi.Client.Models.User#userinfopublisher)
+
+## [RSoftware.Unity.PublisherApi.Client.Models.Vouchers](RSoftware.Unity.PublisherApi.Client.Models.Vouchers)
+
+- [`Voucher`](RSoftware.Unity.PublisherApi.Client.Models.Vouchers#voucher)
 

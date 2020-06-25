@@ -19,20 +19,6 @@ Properties
 | `Single` | TotalPrice |  | 
 
 
-## `InvoiceResponse`
-
-```csharp
-public class RSoftware.Unity.PublisherApi.Client.Models.Invoices.InvoiceResponse
-
-```
-
-Properties
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String[][]` | Payload |  | 
-
-
 ## `InvoiceStatus`
 
 ```csharp

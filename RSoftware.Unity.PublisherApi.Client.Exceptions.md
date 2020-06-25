@@ -6,3 +6,10 @@ public class RSoftware.Unity.PublisherApi.Client.Exceptions.UnityPublisherApiExc
 
 ```
 
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `HttpStatusCode` | ErrorCode |  | 
+
+

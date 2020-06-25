@@ -1,18 +1,3 @@
-## `DownloadsResponse`
-
-```csharp
-public class RSoftware.Unity.PublisherApi.Client.Models.Downloads.DownloadsResponse
-
-```
-
-Properties
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `PackageLink[]` | Links |  | 
-| `String[][]` | Payload |  | 
-
-
 ## `PackageDownloads`
 
 ```csharp
